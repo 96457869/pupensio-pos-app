@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="sphynxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d946ef;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c026d3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Fuchsia Sphinx Circle Base -->
+  <circle cx="256" cy="256" r="240" fill="url(#sphynxGrad)" />
+  <!-- Minimalist, high contrast Sphinx ears & face outline in white -->
+  <path d="M120 150 L185 300 H327 L392 150 L320 235 H192 Z" fill="#ffffff" />
+  <!-- Sphynx cat stylized eyes -->
+  <path d="M190 325 Q220 355 240 325 Z" fill="#ffffff" />
+  <path d="M322 325 Q292 355 272 325 Z" fill="#ffffff" />
+  <!-- Sphynx nose/snout outline -->
+  <polygon points="256,365 242,385 270,385" fill="#ffffff" />
+  <path d="M242 400 Q256 412 270 400" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round" />
+</svg>

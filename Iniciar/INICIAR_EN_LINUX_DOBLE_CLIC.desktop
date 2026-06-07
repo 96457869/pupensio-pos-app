@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=INICIAR EN LINUX (DOBLE CLIC)
+Comment=Iniciar Punto de Venta en Linux
+Exec=/home/seguel/Escritorio/pupensio-pos-app/Iniciar/.sistema/server_linux.sh
+Icon=/home/seguel/Escritorio/pupensio-pos-app/public/assets/logos/executablelogoapp.png
+Terminal=false
+Categories=Office;Finance;
+Path=/home/seguel/Escritorio/pupensio-pos-app/Iniciar
